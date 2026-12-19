@@ -1,0 +1,30 @@
+{
+  "name": "portogw",
+  "version": "1.0.0",
+  "description": "Static portfolio generator - auto-generate from project folders",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/generate.js --watch",
+    "build": "node src/generate.js",
+    "preview": "npx serve . -p 3000",
+    "icons": "node src/generate-icons.js",
+    "clean": "rm -f index.html && rm -rf public/assets"
+  },
+  "keywords": [
+    "portfolio",
+    "static-site-generator",
+    "github-pages"
+  ],
+  "author": "Xein",
+  "license": "MIT",
+  "dependencies": {
+    "glob": "^11.0.0",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "serve": "^14.2.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

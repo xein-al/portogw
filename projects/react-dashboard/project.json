@@ -1,0 +1,14 @@
+{
+  "slug": "react-dashboard",
+  "title": "React Admin Dashboard",
+  "tagline": "Dashboard admin modern dengan React 18, TanStack Query, Zustand, dan Tailwind CSS",
+  "description": "Dashboard admin responsive dengan fitur: autentikasi (login/register/2FA), manajemen user & role, data table dengan sorting/filter/pagination, chart analytics (Recharts), form validation (React Hook Form + Zod), dark mode, i18n (id/en), component library internal, Storybook, CI/CD GitHub Actions, deploy Vercel.",
+  "tags": ["React", "TypeScript", "TanStack Query", "Zustand", "Tailwind CSS", "Recharts", "React Hook Form", "Zod", "Storybook", "Vite"],
+  "cover": "cover.svg",
+  "repo_url": "https://github.com/xein-al/react-dashboard",
+  "demo_url": "https://react-dashboard-xein-al.vercel.app",
+  "start_date": "2025-01",
+  "end_date": "2025-05",
+  "featured": false,
+  "status": "completed"
+}

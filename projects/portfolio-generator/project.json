@@ -1,0 +1,14 @@
+{
+  "slug": "portfolio-generator",
+  "title": "Portfolio Generator",
+  "tagline": "Static site generator untuk portofolio developer — auto-generate dari folder project",
+  "description": "Generator portofolio statis yang membaca folder project dan file project.json, lalu generate single-page HTML dengan filter tag, search, dark mode, dan deploy otomatis ke GitHub Pages. Dibangun dengan Node.js vanilla, zero framework dependency.",
+  "tags": ["Node.js", "JavaScript", "GitHub Actions", "Sharp", "HTML", "CSS"],
+  "cover": "cover.svg",
+  "repo_url": "https://github.com/xein-al/portogw",
+  "demo_url": "https://xein-al.github.io/portogw/",
+  "start_date": "2026-12",
+  "end_date": "present",
+  "featured": true,
+  "status": "in-progress"
+}

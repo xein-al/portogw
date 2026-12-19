@@ -1,0 +1,14 @@
+{
+  "slug": "task-manager-api",
+  "title": "Task Manager API",
+  "tagline": "RESTful API untuk manajemen task dengan autentikasi JWT, role-based access, dan real-time updates",
+  "description": "Backend API lengkap untuk aplikasi manajemen task. Fitur: CRUD task/project, JWT auth dengan refresh token, role-based access control (admin/member), WebSocket untuk real-time updates, rate limiting, input validation, comprehensive testing dengan Vitest + Supertest, dokumentasi OpenAPI/Swagger, deployment ke Vercel dengan Docker.",
+  "tags": ["Node.js", "Express", "TypeScript", "PostgreSQL", "Prisma", "JWT", "WebSocket", "Docker", "Vitest"],
+  "cover": "cover.svg",
+  "repo_url": "https://github.com/xein-al/task-manager-api",
+  "demo_url": "https://task-manager-api.vercel.app/api-docs",
+  "start_date": "2025-06",
+  "end_date": "2025-10",
+  "featured": true,
+  "status": "completed"
+}
