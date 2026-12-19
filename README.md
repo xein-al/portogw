@@ -72,9 +72,9 @@ Opens `http://localhost:3000` with `serve`.
 
 ### Deploy to GitHub Pages
 1. Push to `main` branch
-2. GitHub Actions builds & deploys to `gh-pages` branch
-3. Enable GitHub Pages in repo Settings → Pages → Source: `gh-pages` branch
-4. Live at `https://username.github.io/portogw/`
+2. GitHub Actions builds & deploys via `actions/deploy-pages`
+3. Enable GitHub Pages once in repo Settings → Pages → Source: **GitHub Actions**
+4. Live at `https://xein-al.github.io/portogw/`
 
 ## 📁 Project Structure
 
@@ -160,7 +160,7 @@ Add to `CATEGORY_MAP` in `generate.js` to extend.
 - **Template**: JavaScript template literals (no engine)
 - **Styling**: CSS Custom Properties, Grid/Flexbox
 - **Runtime**: Vanilla ES Modules (`<script type="module">`)
-- **Deploy**: GitHub Actions → `gh-pages` branch
+- **Deploy**: GitHub Actions → `actions/deploy-pages`
 - **Hosting**: GitHub Pages (free, SSL, CDN)
 
 ## 📄 License
